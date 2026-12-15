@@ -1,0 +1,129 @@
+{
+  "redirects": [
+    {
+      "source": "/a-propos-de-genesix.html",
+      "destination": "/pages/a-propos-de-genesix.html",
+      "permanent": false
+    },
+    {
+      "source": "/aide.html",
+      "destination": "/pages/aide.html",
+      "permanent": false
+    },
+    {
+      "source": "/appareils-connectes.html",
+      "destination": "/pages/appareils-connectes.html",
+      "permanent": false
+    },
+    {
+      "source": "/appels.html",
+      "destination": "/pages/appels.html",
+      "permanent": false
+    },
+    {
+      "source": "/assistant.html",
+      "destination": "/pages/assistant.html",
+      "permanent": false
+    },
+    {
+      "source": "/bloques.html",
+      "destination": "/pages/bloques.html",
+      "permanent": false
+    },
+    {
+      "source": "/boostage-statut.html",
+      "destination": "/pages/boostage-statut.html",
+      "permanent": false
+    },
+    {
+      "source": "/confidentialite.html",
+      "destination": "/pages/confidentialite.html",
+      "permanent": false
+    },
+    {
+      "source": "/contacts.html",
+      "destination": "/pages/contacts.html",
+      "permanent": false
+    },
+    {
+      "source": "/conversation.html",
+      "destination": "/pages/conversation.html",
+      "permanent": false
+    },
+    {
+      "source": "/discussions.html",
+      "destination": "/pages/discussions.html",
+      "permanent": false
+    },
+    {
+      "source": "/forgot-password.html",
+      "destination": "/pages/forgot-password.html",
+      "permanent": false
+    },
+    {
+      "source": "/login.html",
+      "destination": "/pages/login.html",
+      "permanent": false
+    },
+    {
+      "source": "/notifications.html",
+      "destination": "/pages/notifications.html",
+      "permanent": false
+    },
+    {
+      "source": "/nouvelle-discussion.html",
+      "destination": "/pages/nouvelle-discussion.html",
+      "permanent": false
+    },
+    {
+      "source": "/parametres.html",
+      "destination": "/pages/parametres.html",
+      "permanent": false
+    },
+    {
+      "source": "/parametres-profil.html",
+      "destination": "/pages/parametres-profil.html",
+      "permanent": false
+    },
+    {
+      "source": "/profil.html",
+      "destination": "/pages/profil.html",
+      "permanent": false
+    },
+    {
+      "source": "/qui-peut-voir-mes-statuts.html",
+      "destination": "/pages/qui-peut-voir-mes-statuts.html",
+      "permanent": false
+    },
+    {
+      "source": "/reaction-jaime.html",
+      "destination": "/pages/reaction-jaime.html",
+      "permanent": false
+    },
+    {
+      "source": "/register.html",
+      "destination": "/pages/register.html",
+      "permanent": false
+    },
+    {
+      "source": "/securite-comptes.html",
+      "destination": "/pages/securite-comptes.html",
+      "permanent": false
+    },
+    {
+      "source": "/signiale.html",
+      "destination": "/pages/signiale.html",
+      "permanent": false
+    },
+    {
+      "source": "/statut.html",
+      "destination": "/pages/statut.html",
+      "permanent": false
+    },
+    {
+      "source": "/stockage.html",
+      "destination": "/pages/stockage.html",
+      "permanent": false
+    }
+  ]
+}
